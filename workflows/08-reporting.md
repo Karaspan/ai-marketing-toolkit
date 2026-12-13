@@ -23,5 +23,5 @@ The report is the product. Whatever the job, every board, founder or client gets
 ## Weekly rhythm
 
 - **Daily brief:** what moved yesterday and what needs a decision today.
-- **Weekly wins:** each team member sends their wins and notes before the weekly doctors' meeting.
+- **Weekly wins:** each team member sends their wins and notes before the weekly client meeting.
 - **Monthly or quarterly review:** the full format above.

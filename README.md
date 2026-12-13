@@ -1,6 +1,8 @@
 # AI Marketing Toolkit
 
-How I run marketing with AI agents and tools, written down so other marketers can use it.
+How I run marketing with a team of AI assistants, written down so other marketers can use it.
+
+By [Kara Wood](https://karaspan.github.io), fractional CMO and strategist.
 
 I work as a fractional CMO and strategist for several clients, including clinics, listed companies, professional firms and family businesses. Over the past year I have built a team of AI assistants around that work. Each one has a single job, and none of them publishes, sends or spends anything without my approval. This repository describes how that team is set up, the workflows it runs and the prompts I use.
 
@@ -34,7 +36,7 @@ AI does the gathering, drafting and checking. A person sets the direction and si
 - **Design:** Canva, for social graphics, carousels and other client assets.
 - **Podcast outreach:** PodPitch, for pitching clients to podcast hosts.
 - **Live video:** StreamYard.
-- **AI assistants and models:** a team of specialist AI assistant bots connected to the tools above, each limited to its own job; Claude for drafting, analysis and building pages and documents; Gemini, including Gemini meeting notes in Google Meet; and Perplexity.
+- **AI assistants and models:** a team of specialist AI assistant bots connected to the tools above, each limited to its own job; Claude for drafting, analysis and building pages and documents; Gemini and Perplexity for research.
 - **AI search and AI ads:** Yolando for AI search visibility (how often AI assistants mention and cite a business), and ChatGPT ads, which I have set up and tested for a client.
 
 ## Rules every workflow follows
@@ -51,4 +53,12 @@ AI does the gathering, drafting and checking. A person sets the direction and si
 
 ## About me
 
-I am Kara Wood, founder of [Kara Wood & Co.](https://karawoodandco.com) and co-founder and Head of Strategy at Tormont Group. As a fractional CMO and strategist, I lead marketing for several clients, including FORM, a medical and aesthetic campus in Toronto where I am Head of Marketing, SDG and Wise Cracks. More about my work is on my [portfolio site](https://karaspan.github.io) and [LinkedIn](https://www.linkedin.com/in/karamariewood).
+I am Kara Wood, a fractional CMO and strategist. I founded [Kara Wood & Co.](https://karawoodandco.com), and I am co-founder and Head of Strategy at Tormont Group. I lead marketing for several clients, including FORM, a medical and aesthetic campus in Toronto where I am Head of Marketing, as well as SDG and Wise Cracks. My work spans healthcare and longevity marketing, mining and critical minerals, and AI marketing.
+
+- [Portfolio site](https://karaspan.github.io)
+- [Longevity Marketing Playbook](https://github.com/Karaspan/longevity-marketing-playbook), my companion repository on marketing longevity programs
+- [GitHub profile](https://github.com/Karaspan) · [LinkedIn](https://www.linkedin.com/in/karamariewood)
+
+## Licence
+
+The text in this repository is shared under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). You may copy and adapt it, including for client work, as long as you credit Kara Wood and link back to this repository. I chose CC BY rather than a software licence because this is written guidance, not code.
